@@ -1,0 +1,2 @@
+short_description,text
+ShopPortal checkout returns 502 Bad Gateway after an application pool recycle,Symptom: checkout returns 502 for all users; other pages work. Cause: the payment worker does not reconnect after the application pool recycles. Workaround: IM-App Support ShopPortal restarts the payment worker. Check: a test order completes.

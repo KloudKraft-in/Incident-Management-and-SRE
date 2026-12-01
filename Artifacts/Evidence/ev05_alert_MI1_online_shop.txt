@@ -1,0 +1,5 @@
+ALERT  MON-SHOP-0502      Severity: CRITICAL
+Time:     10:02
+Service:  Online Shop (ShopPortal checkout)
+Message:  Checkout returns 502 for all customers. Orders have stopped.
+Action:   Raise a P1 incident and open a bridge.

@@ -1,0 +1,3 @@
+correlation_id,caller,cmdb_ci,short_description,assignment_group,impact,urgency,opened_at_local
+IMLAB-P1,anita.rao,ShopPortal,ShopPortal checkout returns 502 for all customers since 10:05,IM-App Support ShopPortal,1,1,10:05
+IMLAB-DISK,rahul.mehta,lnx-shop-db01,lnx-shop-db01: /data 96% full and rising,IM-Linux Platform,2,1,10:12

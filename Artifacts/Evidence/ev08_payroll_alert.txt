@@ -1,0 +1,5 @@
+ALERT  MON-PAY-0911       Severity: WARNING
+Time:     09:00
+Service:  Payroll-App reports
+Message:  Report generation takes 90 seconds on average (normal is 8 seconds).
+Note:     Payroll for 4,200 employees must be paid at 17:00 today (month end).

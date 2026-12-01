@@ -1,0 +1,5 @@
+ALERT  MON-PAY-0219       Severity: CRITICAL
+Time:     14:03
+Service:  Card payments at checkout
+Message:  Card payment success rate is 38% (normal is above 98%). UPI and cash on delivery work.
+Action:   Raise a P1 incident and open a bridge.

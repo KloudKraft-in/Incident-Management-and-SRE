@@ -1,0 +1,22 @@
+MI1 REFERENCE TIMELINE (Online Shop outage). Use this file for Day 2 Lab 3.
+Source: monitoring, ticket history and bridge log of MI1. Times are local clock times.
+
+10:00  Impact starts: checkout returns 502 to all customers (monitoring, after the fact)
+10:02  Monitoring alert MON-SHOP-0502 fires (monitoring)
+10:03  Incident MI1 created, Priority P1, Severity S1; assigned IM-App Support ShopPortal (ticket history)
+10:03  Severity-based escalation to IM-Major Incident Mgmt (ticket history)
+10:08  Bridge opened. IC, Scribe and SME named. Major incident declared. D: cadence every 30 minutes (bridge log)
+10:12  T: SME says all checkout requests fail; browse and search work (bridge log)
+10:20  T: SME says the payment worker on lnx-shop-app01 has not reconnected since the 09:58 pool recycle (bridge log)
+10:24  D: restart the payment worker as in the knowledge article; owner IM-App Support ShopPortal; ETA 10:30 (bridge log)
+10:30  A: restart done (bridge log)
+10:36  T: error rate is zero; service restored (bridge log)
+10:40  T: test order completes; monitoring green for 4 minutes; verified (bridge log)
+
+Facts for the review:
+F1  At 09:58 the application pool was recycled. The payment worker did not reconnect, so checkout returned 502 from 10:00.
+F2  The worker has no automatic reconnect. Same cause as earlier 502 incidents this month.
+F3  The pool recycle runs at 09:58, in business hours. It was moved there by the last deployment.
+F4  The alert did not link to the knowledge article. The team took 12 minutes after the bridge opened to find the cause.
+F5  The workaround (restart the payment worker) is in a knowledge article and was used at 10:24.
+Business: about INR 4 lakh per hour is lost when checkout is down.

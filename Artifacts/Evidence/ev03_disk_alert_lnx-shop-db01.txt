@@ -1,0 +1,6 @@
+ALERT  MON-DB-0087        Severity: WARNING
+Time:     10:12
+Server:   lnx-shop-db01
+Message:  /data is 96% full and rising about 2% per hour
+Forecast: the volume is full in about 2 hours
+Impact:   when /data is full, new orders cannot be saved

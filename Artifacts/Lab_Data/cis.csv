@@ -1,0 +1,10 @@
+name,ci_class,short_description
+Online Shop,cmdb_ci_service,Customer web shop (business service)
+ShopPortal,cmdb_ci_appl,Lab application CI
+Payroll-App,cmdb_ci_appl,Lab application CI
+Corporate VPN,cmdb_ci_appl,Lab application CI
+Active Directory,cmdb_ci_appl,Lab application CI
+Email - Exchange Online,cmdb_ci_appl,Lab application CI
+lnx-shop-app01,cmdb_ci_linux_server,Lab server CI
+lnx-shop-db01,cmdb_ci_linux_server,Lab server CI
+lnx-pay-app01,cmdb_ci_linux_server,Lab server CI

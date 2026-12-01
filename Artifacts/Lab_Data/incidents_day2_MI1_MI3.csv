@@ -1,0 +1,4 @@
+correlation_id,caller,cmdb_ci,short_description,priority_note
+IMLAB-D2-MI1,anita.rao,ShopPortal,Online Shop: checkout returns 502 for all customers,P1 S1
+IMLAB-D2-MI2,anita.rao,ShopPortal,Card payments failing at checkout,P1 S1
+IMLAB-D2-MI3,anita.rao,ShopPortal,Mobile app login failing for a third of customers,P2 S2

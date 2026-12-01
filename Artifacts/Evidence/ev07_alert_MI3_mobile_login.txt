@@ -1,0 +1,5 @@
+ALERT  MON-APP-0733       Severity: MAJOR
+Time:     18:10
+Service:  ShopPortal mobile app, login
+Message:  About one third of login attempts fail since 18:08. Web login works.
+Action:   Raise a P2 incident and open a bridge.

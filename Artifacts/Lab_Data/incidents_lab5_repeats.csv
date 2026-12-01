@@ -1,0 +1,6 @@
+correlation_id,caller,cmdb_ci,short_description,state,close_code,close_notes,days_ago
+IMLAB-L5-1,anita.rao,ShopPortal,ShopPortal checkout returns 502 Bad Gateway,Resolved,Solved (Work Around),Restarted the payment worker; checkout verified with a test order.,25
+IMLAB-L5-2,anita.rao,ShopPortal,ShopPortal checkout returns 502 Bad Gateway,Resolved,Solved (Work Around),Restarted the payment worker; checkout verified with a test order.,20
+IMLAB-L5-3,anita.rao,ShopPortal,ShopPortal checkout returns 502 Bad Gateway,Resolved,Solved (Work Around),Restarted the payment worker; checkout verified with a test order.,15
+IMLAB-L5-4,anita.rao,ShopPortal,ShopPortal checkout returns 502 Bad Gateway,Resolved,Solved (Work Around),Restarted the payment worker; checkout verified with a test order.,10
+IMLAB-L5-5,anita.rao,ShopPortal,ShopPortal checkout returns 502 Bad Gateway,Resolved,Solved (Work Around),Restarted the payment worker; checkout verified with a test order.,5

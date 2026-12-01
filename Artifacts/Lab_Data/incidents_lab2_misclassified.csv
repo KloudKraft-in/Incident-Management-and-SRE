@@ -1,0 +1,5 @@
+correlation_id,caller,cmdb_ci,short_description,impact,urgency,description
+IMLAB-L2-1,rahul.mehta,Payroll-App,"LAB2 Payroll batch fails for all employees, salaries due 17:00",3,3,"Payroll batch stops at step 4 for all 4,200 employees. Salaries are due at 17:00 today."
+IMLAB-L2-2,priya.nair,,LAB2 Cannot change desktop wallpaper,1,1,User would like a new wallpaper. The setting is greyed out by policy. No effect on work.
+IMLAB-L2-3,anita.rao,ShopPortal,LAB2 Product search takes 8 seconds in the mobile app,3,2,About 20% of customers see slow search in the mobile app. Orders still complete.
+IMLAB-L2-4,vikram.shah,,LAB2 Docking station does not detect second monitor,1,1,Executive Office asks for an urgent fix. The laptop screen works.

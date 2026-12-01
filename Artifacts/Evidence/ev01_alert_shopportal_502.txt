@@ -1,0 +1,6 @@
+ALERT  MON-SHOP-0412      Severity: CRITICAL
+Time:     10:05 (start of the 502 errors)
+Service:  ShopPortal checkout
+Message:  More than 50% of checkout requests return HTTP 502 Bad Gateway
+Scope:    All customers. Other pages (browse, search) work.
+Action:   Raise an incident. Notify IM-App Support ShopPortal.

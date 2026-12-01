@@ -1,0 +1,4 @@
+correlation_id,caller,cmdb_ci,short_description,assignment_group,impact,urgency
+IMLAB-L3-1,rahul.mehta,Payroll-App,LAB3 Payroll batch fails at step 4,IM-App Support ShopPortal,1,2
+IMLAB-L3-2,anita.rao,Corporate VPN,LAB3 VPN drops every 10 minutes for the Sales team,IM-End User Computing,2,2
+IMLAB-L3-3,priya.nair,Active Directory,LAB3 Account locked after password change,IM-L1 Service Desk,3,1
