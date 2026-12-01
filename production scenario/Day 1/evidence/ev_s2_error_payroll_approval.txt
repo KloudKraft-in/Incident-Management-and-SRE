@@ -1,0 +1,5 @@
+ERROR PAGE (training example)
+Time: 14:05
+Page: Payroll approval (Payroll-App)
+Message: 503 Service Unavailable. Seen by all 8 HR approvers.
+Note: payroll must be approved by 16:00 today.

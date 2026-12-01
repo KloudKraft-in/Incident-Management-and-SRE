@@ -1,0 +1,83 @@
+# SERVICENOW INCIDENT MANAGEMENT – COMPLETE SCENARIO SUMMARY
+
+## 1. INCIDENT CLASSIFICATION & DETAILS
+
+- Incident Number: INC0010005
+- Caller: Priya Nair
+- Configuration Item (CI): lnx-pay-app01
+- Short Description: Payroll approval page down for all 8 HR approvers (cutoff 16:00)
+- Impact: 2 – Medium
+- Urgency: 1 – High
+- Priority: P2 – High
+- Initial Assignment Group: IM-App Support Payroll
+- Escalated Assignment Group: IM-Linux Platform
+- Final State: Resolved
+
+## 2. SLA TARGETS & BUSINESS DEADLINE
+
+- Incident Created Time: 14:05
+- Response SLA Target: 14:35 (30-minute P2 response target)
+- Resolution SLA Target: 22:05 (8-hour P2 resolution target)
+- Business Cutoff: 16:00
+
+## 3. ESCALATION LOG
+
+### 14:20 – Functional Escalation
+
+- Type: Functional Escalation
+- From: IM-App Support Payroll
+- To: IM-Linux Platform
+- Reason: Payroll approval page requires a service restart on lnx-pay-app01, owned by IM-Linux Platform.
+
+### 14:35 – Escalation Decision
+
+- Action: No additional management escalation raised at 14:35.
+- Reason: The incident was routed to IM-Linux Platform at 14:20. The P2 team-lead notification threshold is 60 minutes after incident creation.
+- Next escalation point: 15:05, if the incident remains open.
+
+## 4. STAKEHOLDER UPDATES – 14:40
+
+### Operations Update – Internal Work Note
+
+- Action: Service restart requested for the payroll approval application on lnx-pay-app01.
+- Owner: IM-Linux Platform.
+- Status: Tracking closely ahead of the 16:00 payroll approval deadline.
+- Next update: 15:10 or earlier.
+
+### HR Business Update – Customer Visible
+
+The payroll approval page is currently unavailable. Our support team is prioritizing this issue to restore access ahead of the 16:00 payroll approval deadline. We will provide another update shortly.
+
+## 5. RESOLUTION & SLA VERDICT – 15:10
+
+- Resolution Time: 15:10
+- Resolution SLA Verdict: MET
+- Incident Start: 14:05
+- Resolved At: 15:10
+- SLA Due Time: 22:05
+- Total Elapsed Time: 1 hour 05 minutes
+
+### Resolution Notes
+
+Resolved at 15:10. Resolution SLA MET: incident started at 14:05, with an 8-hour P2 SLA due at 22:05. Service restarted on lnx-pay-app01 and Priya Nair confirmed that HR approvers could access the payroll approval page before the 16:00 payroll deadline.
+
+### Service Desk Update
+
+The payroll approval page works again since 15:10; ask users to refresh and log a new ticket if it still fails.
+
+## 6. FINAL VALIDATION
+
+- [x] Incident created and classified.
+- [x] P2 priority assigned.
+- [x] Functional escalation documented.
+- [x] 14:35 escalation decision documented.
+- [x] Operations update recorded.
+- [x] HR business update recorded.
+- [x] Service restart completed at 15:10.
+- [x] HR access confirmed by Priya Nair.
+- [x] Resolution SLA verdict: MET.
+- [x] Final incident state: Resolved.
+
+STATUS: INC0010005 SUCCESSFULLY RESOLVED
+
+END OF ARTIFACT

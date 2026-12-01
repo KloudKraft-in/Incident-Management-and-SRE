@@ -1,0 +1,6 @@
+ALERT MON-SHOP-0610  Severity: MAJOR  Time: 20:00
+Service: ShopPortal search and checkout
+Message: Pages take 8 seconds. Orders still complete. All customers.
+
+ALERT MON-SHOP-0611  Severity: CRITICAL  Time: 20:20
+Message: Checkout fails for all customers. Orders stopped. About INR 4 lakh per hour lost.

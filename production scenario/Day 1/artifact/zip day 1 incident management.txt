@@ -1,0 +1,22 @@
+DAY 1 – PAYROLL APPROVAL PAGE DOWN
+ServiceNow Incident Management Submission
+
+Incident Number: INC0010005
+Scenario: Payroll Approval Page Down for HR
+Date: 26 November 2026
+Platform: ServiceNow Personal Developer Instance
+
+CONTENTS
+1. DAY1_Payroll_Incident_Evidence.txt
+   Complete text-based scenario evidence covering incident classification,
+   SLA targets, functional escalation, escalation decision, stakeholder
+   updates, resolution, and final validation.
+
+SUBMISSION STATUS
+Scenario status: Completed
+Incident final state (as reported): Resolved
+Resolution SLA verdict: MET
+Resolution time: 15:10
+
+Note: This ZIP contains text-based evidence prepared from the details
+provided for the lab. It is not a live ServiceNow export or screenshot.

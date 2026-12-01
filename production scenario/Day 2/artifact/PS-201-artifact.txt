@@ -1,0 +1,144 @@
+# PS-201 – EVENING TRAFFIC BECOMES AN OUTAGE
+## ServiceNow Incident Management – Day 2 Artifact
+
+**Incident Number:** INC0010008  
+**Incident Title:** ShopPortal – Evening Campaign Traffic Outage  
+**Caller:** System Administrator  
+**Priority:** P1 – Critical  
+**Category:** Software  
+**Subcategory:** Application Error  
+**Assignment Group:** Software  
+
+---
+
+## 1. INITIAL INCIDENT CLASSIFICATION – 20:00
+
+At 20:00, ShopPortal search and checkout were taking 8 seconds. All customers were affected, but orders were still completing.
+
+- Impact: 1 – High
+- Urgency: 2 – Medium
+- Priority: P2 – High
+
+## 2. INCIDENT RECLASSIFICATION – 20:20
+
+At 20:20, checkout failed for all customers and orders stopped completely.
+
+- Impact: 1 – High
+- Urgency: 1 – High
+- Priority: P1 – Critical
+
+**RECLASSIFIED Work Note:**  
+ShopPortal checkout is now failing for all customers. Orders have stopped completely. All customers are affected. Estimated business impact is INR 4 lakh per hour.
+
+Incident reclassified due to complete checkout failure affecting all customers.
+
+## 3. MAJOR INCIDENT DECLARATION AND BRIDGE DECISION
+
+**MAJOR INCIDENT DECLARED – 20:20**
+
+ShopPortal experienced a major service outage. Checkout failed for all customers and orders stopped completely. Estimated business impact was INR 4 lakh per hour.
+
+A major incident bridge was documented to coordinate response activities, communicate updates and track recovery decisions.
+
+**Incident Coordinator:** System Administrator.
+
+**Decision 1:** Add capacity to ShopPortal to restore checkout service and coordinate pausing campaign emails.
+
+**Owners:**
+- Application Support Team – Capacity action.
+- Campaign Team – Pause campaign emails.
+
+**Deadline:** Start immediately at 20:40 and complete the actions as soon as possible.
+
+## 4. EXECUTIVE SUMMARY – 20:50
+
+At 20:20, ShopPortal checkout failed for all customers and orders stopped, causing a major service outage.
+
+The team decided at 20:40 to add capacity, and the Campaign Team agreed to pause campaign emails.
+
+By 20:50, checkout was working again and a test order completed; the outage lasted 30 minutes, with estimated lost business of INR 2 lakh.
+
+## 5. OUTAGE WINDOW AND BUSINESS LOSS
+
+- Outage Start: 20:20
+- Service Restored: 20:50
+- Outage Window: 20:20 to 20:50
+- Total Outage Duration: 30 minutes
+
+**Estimated Business Loss:** INR 4,00,000 per hour.
+
+Calculation:
+
+30 minutes = 0.5 hour
+
+INR 4,00,000 × 0.5 = INR 2,00,000
+
+**Total Estimated Business Loss: INR 2 lakh.**
+
+## 6. POST-INCIDENT REVIEW (PIR)
+
+### Immediate Cause
+At 20:20, ShopPortal checkout became unavailable for all customers and orders stopped completely during the evening campaign.
+
+### Root Cause
+The marketing campaign caused traffic to increase to approximately three times the normal level, resulting in the ShopPortal service outage.
+
+### Contributing Factors
+- No alert was configured to detect traffic growth.
+- Increased campaign traffic was not identified early enough.
+- Additional capacity was required to restore checkout service.
+
+### SMART Corrective Action 1 – Traffic Monitoring Alert
+
+**Owner:** Monitoring / Operations Team.
+
+**Action:** Configure and test a traffic-growth alert for ShopPortal.
+
+**Deadline:** Within 10 business days.
+
+**Measurement:** Alert must trigger successfully during a controlled test and notify the responsible team.
+
+**Approval:** Change Manager / CAB approval required before implementing production monitoring changes.
+
+### SMART Corrective Action 2 – Campaign Readiness
+
+**Owner:** Application Support Team and Campaign Team.
+
+**Action:** Create a pre-campaign checklist covering traffic expectations, capacity review, team coordination and campaign email pause criteria.
+
+**Deadline:** Within 10 business days and before the next scheduled campaign.
+
+**Measurement:** Checklist documented, reviewed by both teams and used for the next campaign.
+
+**Approval:** No CAB approval normally required for this process improvement unless it involves a production change.
+
+### Change Manager / CAB Approval
+
+Action 1 requires Change Manager / CAB approval before implementation.
+
+Action 2 is a process improvement and normally does not require CAB approval.
+
+No production change is approved as part of this PIR.
+
+---
+
+## 7. SUBMISSION AND COMPLETION STATUS
+
+| Requirement | Status |
+|---|---|
+| Initial incident classification | Completed |
+| Incident reclassification | Completed |
+| Major Incident declaration and bridge decision documented | Completed |
+| Executive Summary | Completed |
+| Outage duration calculation | Completed |
+| Business loss calculation | Completed |
+| PIR Work Notes | Completed |
+| PIR text attachment uploaded | Completed |
+
+**Incident Number:** INC0010008
+
+**PIR Attachment:** INC0010008_PIR.txt
+
+**Overall Status:** All five scenario documentation tasks completed.
+
+**Note:** This artifact records the work and evidence provided in the ServiceNow incident. It does not independently confirm actual Major Incident workflow activation or production recovery actions.
